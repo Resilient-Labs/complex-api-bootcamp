@@ -1,22 +1,17 @@
-# 📊 Project: Complex API 
+![img](nicknames.png)
+# Random Nickname
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+    Generate random nicknames using a name generator API
 
-### How to submit your code for review:
+## Live Project-
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+https://eric-complexapi1.netlify.com/
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+## Languages Used
+
+    JavaScript HTML CSS
+
+### What I Learned
+
+How to add the functionality of an API onto an existing project.
