@@ -1,0 +1,18 @@
+body {
+    background-color: pink;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px 0; 
+}
+
+h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+img, button {
+    display: block;
+    margin: 10px auto;
+}
+
