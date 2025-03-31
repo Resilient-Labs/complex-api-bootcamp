@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    margin-left: 25%;
+    margin-right: 25%;
+    background-image: url(background.jpg);
+    background-size: 100%;
+    color: white;
+}
+
+p{
+    background-color: rgb(105, 88, 66);
+}
+
+h1, h2{
+    background-color: rgb(105, 88, 66);
+}
+
+.title{
+    font-size: 50px;
+}
