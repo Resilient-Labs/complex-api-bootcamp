@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="This is where your description goes">
+    	<meta name="keywords" content="one, two, three">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Complex API #1</title>
+
+		<!-- external CSS link -->
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+	<body>
+		<header>
+			<nav>
+				<div class="logo">
+					<i class="fas fa-utensils"></i> Restaurant Finder
+				</div>
+				<ul>
+					<li><i class="fas fa-home"></i> Home</li>
+					<li><i class="fas fa-info-circle"></i> About</li>
+					<li><i class="fas fa-envelope"></i> Contact</li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<section>
+        		<h1>Search for restaurants in your city!</h1>
+        		<label for="location">Enter a city and country:</label>
+        		<input type="text" id="city" placeholder="e.g., Boston, Dubai, Santo Domingo" required>
+        		<input type="text" id="country" placeholder="e.g., England, United States, Dominican Republic" required>
+        		<button type="button" name="button">Find restaurants</button>
+        		<ul id="restaurantUl"></ul>
+			</section>	
+		</main>	
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
