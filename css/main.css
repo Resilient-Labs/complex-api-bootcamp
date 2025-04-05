@@ -1,0 +1,9 @@
+* {
+text-align: center;
+margin: 2% auto;
+}
+
+iframe {
+    height: auto;
+    display: block;
+}
