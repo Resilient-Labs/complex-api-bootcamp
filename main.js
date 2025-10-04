@@ -1,6 +1,5 @@
-// I found this google translate api in the github issues repo:
+// I found this google translate api in this github issue:
 // https://github.com/ssut/py-googletrans/issues/268
-// Translate a word from any language to english and get it's definition and pronunciation (for English language learners)
 
 // Dictionary API + docs: https://dictionaryapi.com/products/api-collegiate-dictionary
 const MERRIAM_WEBSTER_KEY = ""; // ADD KEY
@@ -76,7 +75,6 @@ languages.forEach((lang) => {
 function getTrans() {
   const originalText = document.querySelector("input").value;
   const sourceLanguage = document.querySelector("select").value;
-  console.log(originalText, sourceLanguage);
 
   const translationURL = `https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=${sourceLanguage}&tl=en&q=${originalText}`;
 
@@ -86,13 +84,11 @@ function getTrans() {
       // Comment out fetch call and use data below for testing to prevent getting rate limited
       //   const data = [["Bye", "en"]];
       const translationText = data[0].toLowerCase();
-      console.log("ORIG", originalText, "TRANS", translationText);
       const dictionaryURL = `https://www.dictionaryapi.com/api/v3/references/collegiate/json/${translationText}?key=${MERRIAM_WEBSTER_KEY}`;
 
       fetch(dictionaryURL)
         .then((res) => res.json())
         .then((obj) => {
-          console.log(obj);
           // Comment out fetch call and use obj below for testing to prevent getting rate limited
           // const obj = [
           //   {
@@ -172,19 +168,25 @@ function getTrans() {
           // ];
           document.getElementById("container").innerText = translationText;
 
-          // Only include first 3 definitions as the returned list's relevance fades further down
-          obj.slice(0, 3).forEach((word) => {
-            console.log(word);
+          // Only include first 2 definitions as the returned list's relevance fades further down
+          obj.slice(0, 2).forEach((word) => {
             const { shortdef, hwi, fl } = word;
             const firstLetter = translationText[0];
-            const audioFile = hwi.prs ? hwi.prs[0].sound.audio : "";
-            const audio = `https://media.merriam-webster.com/audio/prons/en/us/mp3/${firstLetter}/${audioFile}.mp3`;
-            console.log(audio);
             const section = document.createElement("section");
-            section.innerHTML = `
+
+            if (hwi.prs) {
+              const audioFile = hwi.prs[0].sound.audio;
+              const audio = document.createElement("audio");
+              audio.controls = true;
+              audio.src = `https://media.merriam-webster.com/audio/prons/en/us/mp3/${firstLetter}/${audioFile}.mp3`;
+              section.appendChild(audio);
+            }
+            const div = document.createElement("div");
+            div.innerHTML = `
               <p>${hwi.prs ? hwi.prs[0].mw : ""} - <span>${fl}</span></p>
               <p>${shortdef}</p>
             `;
+            section.appendChild(div);
             document.getElementById("container").appendChild(section);
           });
         })
