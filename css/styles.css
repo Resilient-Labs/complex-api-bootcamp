@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: url("../img/map.avif") center/cover no-repeat fixed;
+    color: #f9f9f8;
+    font-family: "DM Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 56px 16px 40px;
+    overflow-x: hidden;
+    font-size: 20px;
+}
+
+/* darker veil for readability on map */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .1);
+    z-index: -1;
+}
+
+h1 {
+    font-family: "Unbounded", cursive;
+    font-weight: 800;
+    font-size: clamp(32px, 5vw, 60px);
+    text-align: center;
+    letter-spacing: .5px;
+    color: #2f2f04;
+    text-shadow: 0 0 18px rgba(255, 255, 255, .38);
+    margin: 0 0 18px;
+}
+
+.tagline {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.5rem;
+    opacity: .9;
+    margin: -4px 0 22px;
+    text-align: center;
+    letter-spacing: .3px;
+    color: #2f2f04;
+}
+
+
+#countryForm {
+    width: 400px;
+    background: rgba(22, 23, 25, .72);
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .55);
+}
+
+label {
+    font-size: .95rem;
+    opacity: .85;
+}
+
+#countryInput {
+    flex: 1;
+    background: rgba(255, 255, 255, .08);
+    color: #f9f9f8;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 10px;
+    padding: 10px 12px;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+#countryInput::placeholder {
+    color: rgba(255, 255, 255, .65);
+}
+
+#countryInput:focus {
+    border-color: #00b8a9;
+    box-shadow: 0 0 0 2px rgba(0, 184, 169, .28);
+}
+
+button {
+    background: linear-gradient(90deg, #00b8a9, #f8b500);
+    color: #111;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(248, 181, 0, .35);
+    filter: brightness(1.03);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#statusMsg {
+    margin: 10px 0 0;
+    opacity: .95;
+}
+
+#result {
+    width: min(520px, 92vw);
+    margin-top: 28px;
+    padding: 20px;
+    background: rgba(22, 23, 25, .75);
+    /* a bit more transparent to show map */
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 16px;
+    backdrop-filter: blur(8px) saturate(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .6);
+    text-align: center;
+    transition: transform .25s ease, opacity .25s ease, background .4s ease;
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+#result:not([hidden]) {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#result h2 {
+    font-family: "Unbounded", cursive;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+#flag {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 12px 0;
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+#rate {
+    display: inline-block;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .14);
+    border: 1px solid rgba(255, 255, 255, .18);
+    cursor: pointer;
+    font-size: 20px;
+    color: #ffd56b;
+    transition: background .2s ease, transform .2s ease;
+}
+
+#rate:hover {
+    background: rgba(255, 255, 255, .2);
+    transform: translateY(-1px);
+}

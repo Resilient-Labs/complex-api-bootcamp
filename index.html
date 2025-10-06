@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <h1>Map My Money</h1>
+    <p class="tagline">Type a country. Watch your money move.</p>
+
+    <form id="countryForm">
+        <label for="countryInput">Country</label>
+        <input id="countryInput" name="country" autocomplete="off" />
+        <button type="submit">Find</button>
+    </form>
+
+    <p id="statusMsg"></p>
+
+    <article id="result" hidden>
+        <h2 id="name"></h2>
+        <img id="flag" alt="" />
+        <p>Capital: <span id="capital"></span></p>
+        <p>Currency: <span id="currencyCode"></span> — <span id="currencyName"></span></p>
+        <p>Rate: <span id="rate"></span></p>
+    </article>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
