@@ -2,7 +2,7 @@
 
 A sleek front-end app where you can type any **country** and instantly see its **flag**, **capital**, **currency**, and **exchange rate to USD** — all displayed over a vintage map backdrop.
 
-[Link to project](replace with your live demo link)  
+[Link to project](https://complex-country-currency-api.vercel.app/)  
 
 ![screenshot](img/currency.png "Map My Money — Country Currency Mapper")
 
