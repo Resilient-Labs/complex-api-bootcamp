@@ -1,22 +1,32 @@
-# 📊 Project: Complex API 
+# English Translator App
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+> Get the English translation and pronunciation of any word.
 
-### How to submit your code for review:
+> <img src="./images/screenshot.png" alt="Screenshot of completed English Translator App" width="500">
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+## Table of Contents
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+1. [Tech Stack](#tech-stack)
+1. [Development](#development)
+   1. [Translation and Dictionary API](#translation-and-dictionary-api)
+   1. [Notes](#notes)
+
+## Tech Stack
+
+- **HTML**
+- **CSS**
+- **JavaScript**
+
+## Development
+
+### Translation and Dictionary API
+
+- Obtain a free Dictionary API key from Merriam-Webster at: https://dictionaryapi.com/
+- Update the `MERRIAM_WEBSTER_KEY` value with your key on line 1 of main.js.
+- Open the app in your browser, select a language, enter a word, and view the English translation, definition, and pronunciation!
+
+### Notes
+
+The API key-free Google Translate API was found in this GitHub issue: https://github.com/ssut/py-googletrans/issues/268.
+
+Visit the official Dictionary API documentation at https://dictionaryapi.com/products/api-collegiate-dictionary for more information on API use, copyright, and rate limitations.
