@@ -1,22 +1,33 @@
-# 📊 Project: Complex API 
+# 💸 Map My Money — Country Currency Mapper
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+A sleek front-end app where you can type any **country** and instantly see its **flag**, **capital**, **currency**, and **exchange rate to USD** — all displayed over a vintage map backdrop.
 
-### How to submit your code for review:
+[Link to project](https://complex-country-currency-api.vercel.app/)  
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+![screenshot](img/currency.png "Map My Money — Country Currency Mapper")
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+---
+
+## How It’s Made:
+**Tech used:** HTML, CSS, JavaScript  
+
+Map My Money fetches country and currency data from public APIs and displays it in a glassy, modern layout.  
+The background features a textured map image for a global, travel-inspired aesthetic.  
+When you click the rate, it inverts the conversion (USD ⇄ Local Currency) for quick comparisons.
+
+---
+
+## Optimizations
+- Improve color contrast for better readability on bright map areas.  
+- Add a dropdown of suggested countries for faster searches.  
+- Include a “Top 5 Currencies Today” section for global trends.  
+- Animate a glowing marker effect behind the selected country flag.  
+
+---
+
+## Lessons Learned
+- Handling **multiple API calls** smoothly and efficiently.  
+- Designing readable text and contrast over detailed backgrounds.  
+- Creating glass-style UI elements with **blur and transparency**.  
+- Using **fetch** to manage real-time data updates.  
+- Keeping layouts minimal while still visually engaging.  
