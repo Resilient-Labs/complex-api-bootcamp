@@ -32,36 +32,10 @@ const select = document.getElementById('characters');
           console.error('Error:', err);
         });
     });
+// completed with the help of Angie, Sylvie, chatgpt and MJ
 
 
 
-
-
-
-
-
-
-// const character = document.getElementById('characters')
-// const char = document.getElementById('characters').value
-
-
-// fetch("https://thronesapi.com/api/v2/Characters")
-//   .then((response) => response.text())
-//   .then((result) => console.log(result))
-
-
-// fetch('https://api.gameofthronesquotes.xyz/v1/characters')
-//   .then(res => res.json())
-//   .then((result) => console.log(result))
-//     console.log(result) 
-  
-
-// document.querySelector('h2').innerText += `${data[0].name}`
-
-//   .catch(err => {
-//     console.error('error', err)
-//   })
-  
 
 
 
