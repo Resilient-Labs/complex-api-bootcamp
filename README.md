@@ -2,21 +2,6 @@
 
 ### Goal: Use data returned from one api to make a request to another api and display the data returned
 
-### How to submit your code for review:
+This website uses 2 API's to first fetch information about the dog breed entered by the user, then that dog breed name found in the first API is used to search for an image of said dog using a second API
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
-
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+The API's were dratically different when it came to how the breeds were listed and the types avalible, so a lot of the site isn't fully complete and common dog breeds show up as unavalible for the first API or the image will not appear for the second.
