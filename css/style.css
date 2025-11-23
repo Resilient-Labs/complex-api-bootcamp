@@ -1,0 +1,43 @@
+/******************************************
+/* CSS
+/*******************************************/
+
+/* Box Model Hack */
+*{
+  box-sizing: border-box;
+}
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+img{
+  display: block;
+  margin: 0 auto;
+}
+
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
+body{
+  text-align: center;
+}
+h1{
+  margin-top: 50px;
+  font-size: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  background-image: url("/week-7/complex-api-bootcamp/img/background.jpg");
+}
+
+#results{
+  background-color: rgb(75, 124, 174);
+  margin-right: 50px;
+  margin-left: 50px;
+}
+h1, h2, h3{
+  margin-right: 200px;
+  margin-left: 200px;
+  background-color: rgb(75, 124, 174);
+}
