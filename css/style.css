@@ -1,0 +1,176 @@
+/******************************************
+/* Box Model Reset
+/******************************************/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/******************************************
+/* LAYOUT
+/******************************************/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(10, 35, 80, 0.85); 
+    color: rgb(30, 30, 30);
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: rgb(50, 65, 90); 
+    color: rgb(245, 245, 245);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    color: rgb(255, 165, 0); 
+}
+
+header p {
+    font-size: 1.8rem;
+    color: rgb(200, 220, 240);
+    margin-top: 5px;
+}
+
+main.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.search-panel {
+    flex: 1;
+    background-color: rgb(200, 210, 220); 
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid rgb(150, 150, 150);
+    font-size: 1.2rem;
+}
+
+.search-box button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgb(255, 140, 50);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+#productResults li {
+    background-color: rgb(245, 245, 245);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-left: 4px solid rgb(255, 140, 50);
+    border-radius: 6px;
+    font-size: 1.2rem;
+}
+
+#productResults img {
+    max-width: 100%;
+    margin-top: 8px;
+}
+
+.recall-info {
+    display: block;
+    margin-top: 8px;
+    color: rgb(200, 50, 50); 
+    font-weight: 500;
+}
+
+.news-panel {
+    flex: 1;
+    max-width: 50%;
+    background-color: rgb(40, 45, 55); 
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    max-height: 80vh;
+    overflow-y: scroll; 
+}
+
+.news-panel h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: rgb(255, 165, 0);
+    border-bottom: 1px solid rgb(255, 165, 0);
+    padding-bottom: 5px;
+}
+
+#recallNewsList li {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: rgb(240, 240, 240);
+    border-left: 3px solid rgb(255, 165, 0);
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+#recallNewsList li .date {
+    display: block;
+    font-size: 0.9rem;
+    color: rgb(80, 80, 80);
+}
+
+.recall-reason{
+    color:red;
+}
+
+.recall-title{
+    color:rgb(230, 127, 11);
+    text-decoration: underline;
+}
+
+footer p {
+    color:white;
+    padding:20px;
+    text-align: center;
+}
+/******************************************
+/* ADDITIONAL STYLING
+/******************************************/
+@media (max-width: 900px) {
+    main.container {
+        flex-direction: column;
+    }
+    .news-panel {
+        max-width: 100%;
+    }
+    .search-panel {
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    header p {
+        font-size: 0.9rem;
+    }
+    .search-box input, .search-box button {
+        font-size: 0.9rem;
+        padding: 6px;
+    }
+}
+
+/* Citation:
+Guidance in code syntax or code debug from Google AI Overview, Co-Pilot Suggestions, StackOverflow
+Referenced from Tutorial - https://www.youtube.com/watch?v=b5rjEW-_6po and https://www.youtube.com/watch?v=G7XJRLaq2Cw */
