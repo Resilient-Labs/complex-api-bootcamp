@@ -1,22 +1,14 @@
-# 📊 Project: Complex API 
+Project: Complex API 
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+This complex API project is built using HTML, CSS, and JavaScript. It integrates two APIs: the first provides country information along with their currencies, and the second converts currencies based on their USD value. The user enters a country name in the input field and sees its currency value compared to the USD.
 
-### How to submit your code for review:
+How It's Made:
+Tech used: HTML, CSS, and JavaScript
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Lessons Learned:
+From this complex api project, I learned how to use Object.key() method which returns an array of a given object's own enumerable string-keyed property names. 
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+<img width="810" height="365" alt="money" src="https://github.com/user-attachments/assets/fdd65dbe-4e84-4298-b555-14697b96eb68" />
+
+Find the live project here https://innocent-r.github.io/complex-api1/
