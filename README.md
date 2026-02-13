@@ -2,21 +2,18 @@
 
 ### Goal: Use data returned from one api to make a request to another api and display the data returned
 
-### How to submit your code for review:
+![Alt text](Screenshot.png "screenshot")
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+#### About
+* Using a weather API and the pokemon database, compare the real region entered
+to their pokemon world equivalent and display a random pokemon from that region
+* Else, display a random pokemon
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+##### Tech used
+* JavaScript
+* HTML
+* CSS
+
+##### Lessons Learned
+* Improved creating and navigating arrays
+* Combining navigating arrays with navigating API's

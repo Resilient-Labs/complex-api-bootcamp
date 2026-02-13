@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="This is where your description goes">
+    	<meta name="keywords" content="one, two, three">
+
+		<title>Pokemon Weather Search</title>
+
+		<!-- external CSS link -->
+		<link rel="stylesheet" href="css/normalize.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+
+		<fieldset>
+			<legend>Search Region</legend>
+			<input id="wildCard" type="text" name="userInput" value="" placeholder="US State/Europe/Asia Country">
+			<button type="submit" name="button">Submit Request</button>
+			<!-- <button type="submit" id="secondSearch" name="button2">Search Two</button> -->
+		</fieldset>
+		<section class="pt1">
+			<h1>Weather</h1>
+				<p id="country"></p>
+				<p id="locName"></p>
+				<p id="weatherConditions"></p>
+				<p id="temp_f"></p>
+			<h2>Region</h2>
+			<p>This region's Pokemon equivalent is: </p> <p id="regionText"></p>
+		</section>
+		<section class="pt2">
+			<h1 id="monName">Random Pokemon Name</h1>
+			<span id="typeOne"></span><span></span> <span id="typeTwo"></span>
+			<img id="sprite" src="">
+		</section>
+		
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
