@@ -1,22 +1,16 @@
-# 📊 Project: Complex API 
+### ** Project: Get News from TechCrunch**
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/f647d93e-f374-4ff9-ab83-fe659e9cabe4" />
 
-### Goal: Use data returned from one api to make a request to another api and display the data returned
+### **Goal:**
+ Use data returned from one api to make a request to another api and display the data returned
 
-### How to submit your code for review:
+### Tech Stack
+- HTML
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+- CSS
+  
+- JavaScript
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+### Live Demo
+Click the link on the right under About to see the live demo.
+
